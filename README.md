@@ -2,14 +2,13 @@
 
 This repository contains the privacy policy for BabyGrowthPal mobile application.
 
-## Available Languages
+## Privacy Policy
 
-- [한국어 (Korean)](https://yourusername.github.io/BabyGrowthPal-privacy/)
-- [English](https://yourusername.github.io/BabyGrowthPal-privacy/privacy-en.html)
+- [English](https://yourusername.github.io/BabyGrowthPal-privacy/)
 
 ## Contact
 
-For privacy-related inquiries, please contact: privacy@babygrowthpal.app
+For privacy-related inquiries, please contact: grace.dev.studio@gmail.com
 
 ## Last Updated
 
